@@ -26,7 +26,7 @@ volume of data, the speed of operations, and the interconnectedness of this nati
 that challenges the limits of traditional management, oversight, and planning methods.
 To meet the demands of the 21st century and achieve its strategic goals, the Department must embrace a
 foundational technological shift. Artificial Intelligence represents this shift. It is not merely a collection of discrete
-software tools but a new parad igm for decision-making and operations, akin to the transformative impact of the
+software tools but a new paradigm for decision-making and operations, akin to the transformative impact of the
 internet or the Global Positioning System (GPS). The core power of AI lies in its ability to process immense and
 diverse datasets, recognize complex patterns invisible to human analysts, and generate predictive judgments with
 accuracy at a scale and speed that is otherwise unattainable. All this while maintaining strong safeguards for civil
@@ -131,8 +131,8 @@ situational awareness of conditions for the day ahead. Leveraging contributing f
 can propagate awareness across the system and proactively take action on potential drivers of safety risk,
 ultimately strengthening operational safety and resilience in the NAS.
 Automatic Speech Recognition (Voice Transcription) – VTACT
-V oice communication remains the primary method of exchanging information between pilots and air traffic
-controllers, yet it creates challenges for analysis and data-driven insights. The V oice Transcription for Air Traffic
+Voice communication remains the primary method of exchanging information between pilots and air traffic
+controllers, yet it creates challenges for analysis and data-driven insights. The Voice Transcription for Air Traffic
 Communications (VTACT) initiative addresses this gap by transcribing audio recordings of radio transmissions
 into text across the entire national airspace. By converting these communications into an accessible, analyzable
 textual dataset, VTACT will provide a rich new source of information . This capability is expected to enhance
@@ -200,7 +200,7 @@ invent new forms of concrete or asphalt that can autonomously repair their own c
 reducing long- term maintenance needs. Another transformative research area is the development of fully
 autonomous robotic systems for infrastructure construction. These systems could operate 24/7 with minimal
 human oversight, dramatically accelerating the construction of new capacity while removing human workers from
-hazardous environments. These forward-looking investments show a long- term vision that moves beyond mere
+hazardous environments. These forward- looking investments show a long- term vision that moves beyond mere
 optimization to the fundamental reinvention of how infrastructure is designed, built, and maintained.
 U.S. DEPARTMENT OF TRANSPORTATION 9
 INFRASTRUCTURE
@@ -226,7 +226,7 @@ with greater accuracy and consistency. By automating analysis and delivering uni
 AI project will enable earlier detection of structural issues, reduce inspection time and costs, and improve asset
 management and safety planning.
 10 AI STRATEGY | FY 2026-2027
-INNOV ATION
+INNOVATION
 Leading Global Transportation Innovation by Accelerating the
 Technology Lifecycle
 DOT has a significant role to play in positioning the United States to lead the world in transportation technology
@@ -307,7 +307,7 @@ transportation system and the internal accountability of the Department. Artific
 automation are the keys to modernizing the Department's 20th-century processes to meet 21st-century challenges.
 This goal will be achieved through a comprehensive, three-pronged approach. First, AI will help to automate the
 analysis of regulatory code to assist with the identification and elimination of outdated rules, and streamline
-complex and time -consuming processes like environmental reviews and permitting. Second, AI will accelerate
+complex and time-consuming processes like environmental reviews and permitting. Second, AI will accelerate
 the delivery of critical infrastructure projects from conception to completion by enabling digital construction
 management, optimizing project schedules, and promoting the use of innovative, time -saving contracting
 methods. Third, AI will fundamentally modernize the Department's own internal operations by automating high-
@@ -379,7 +379,7 @@ objectives in Safety, Infrastructure, Innovation, and Efficiency, are all driven
 to transform the Department from a reactive to a proactive, predictive, and data -driven organization. The shift
 from investigating incidents to preventing them, from repairing failed infrastructure to predicting its needs, from
 cumbersome regulation to agile governance, and from manual processes to intelligent automation is the consistent
-thread that runs through the entire AI strategy. This represents a holistic vision for a more effective and modern
+thread that runs through the entire AI strategy. This re presents a holistic vision for a more effective and modern
 Department. This document shows illustrative examples how AI supports the DOT mission, and a complete set
 of DOT public AI U se Cases can be found here: https://data.transportation.gov/Administrative/Department -of-
 Transportation-Inventory-of-Artifici/anj8-k6f5/.
