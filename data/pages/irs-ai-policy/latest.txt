@@ -2,7 +2,6 @@
 Skip to main content
 An official website of the United States government
 Here's how you know
-Here's how you know
 Official websites use .gov
 A
 .gov
@@ -15,18 +14,9 @@ lock
 or
 https://
 means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.
-English
-Español
-中文 (简体)
-中文 (繁體)
-한국어
-Русский
-Tiếng Việt
-Kreyòl ayisyen
+Search IRS tasks, forms, and answers
+Suggestions
 Information Menu
-Help
-News
-Tax Pros
 Sign in
 Individual
 Business
@@ -36,18 +26,6 @@ Refunds
 Payments
 Tax records
 Create account
-Search
-Help Menu Mobile
-Sign in
-Individual
-Business
-Tax Pro
-Access your tax information with an IRS account.
-Refunds
-Payments
-Tax records
-Create account
-Menu
 Main navigation
 File
 Overview
@@ -134,14 +112,28 @@ Identity theft
 Fake IRS email or message
 Tax return preparer misconduct
 Help for tax professionals
-Search
-Include Historical Content
-- Any -
-No
-Include Historical Content
-- Any -
-No
-Search
+Information Menu 2
+Help
+News
+Tax Pros
+English
+Español
+中文 (简体)
+中文 (繁體)
+한국어
+Русский
+Tiếng Việt
+Kreyòl ayisyen
+Help Menu Mobile
+Sign in
+Individual
+Business
+Tax Pro
+Access your tax information with an IRS account.
+Refunds
+Payments
+Tax records
+Create account
 File
 Overview
 INFORMATION FOR…

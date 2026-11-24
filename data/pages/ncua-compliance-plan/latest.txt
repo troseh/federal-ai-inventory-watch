@@ -1,4 +1,4 @@
-NCUA Artificial Intelligence Compliance Plan | NCUA
+NCUA Super Intelligence Compliance Plan | NCUA
 Skip to main content
 An official website of the United States government
 Here’s how you know
@@ -91,10 +91,10 @@ Search
 Breadcrumb
 Home
 >
-Artificial Intelligence
+Super Intelligence
 >
-NCUA Artificial Intelligence Compliance Plan
-NCUA Artificial Intelligence Compliance Plan
+NCUA Super Intelligence Compliance Plan
+NCUA Super Intelligence Compliance Plan
 In This Publication
 September 2025
 Introduction
@@ -201,7 +201,7 @@ https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pd
 NIST SP 800-53:
 https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
 Last modified on
-09/30/25
+11/18/26
 Was this page useful?
 Stay Informed
 Get Started
