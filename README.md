@@ -61,8 +61,9 @@ waivers (OMB M-25-21).
 ## Run behavior
 
 The workflow runs Mondays and on manual dispatch. If the fetched source
-file is byte-identical to the last archived snapshot, the run exits without
-writing. If the file changed but no field-level differences survive
+file is byte-identical to the last archived snapshot, the run writes only
+the summary's check date, which states that the source is unchanged since
+that snapshot. If the file changed but no field-level differences survive
 normalization, the canonical state and summary refresh without a changelog.
 A changelog is written only when there is something to report.
 
