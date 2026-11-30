@@ -348,8 +348,9 @@ def _md_counts(counts, limit=None):
 
 
 def write_summary(today, rows, fields, snapshot_label):
-    lines = [f"# Inventory summary — {today}", "",
+    lines = [f"# Inventory summary — checked {today}", "",
              f"Source snapshot: `{snapshot_label}` · {len(rows)} use cases", "",
+             f"Last checked {today}. The source file matched this snapshot on that date.", "",
              "All figures below are counts of values as published in the source file.", "",
              "## Status", "", "| status | count |", "| --- | --- |"]
     lines += _md_counts(_count(rows, "impact_status"))
@@ -478,6 +479,27 @@ def run_pipeline(new_text, today=None, snapshot_label=None):
     return path
 
 
+def _mark_summary_checked(today: str) -> None:
+    """Refresh the check date in SUMMARY.md when the source file has not changed."""
+    p = _summary_path()
+    if not p.exists():
+        return
+    lines = p.read_text(encoding="utf-8").split("\n")
+    note = f"Last checked {today}. The source file matched this snapshot on that date."
+    if lines and lines[0].startswith("# Inventory summary"):
+        lines[0] = f"# Inventory summary — checked {today}"
+    for i, line in enumerate(lines):
+        if line.startswith("Last checked "):
+            lines[i] = note
+            break
+    else:
+        for i, line in enumerate(lines):
+            if line.startswith("Source snapshot:"):
+                lines[i + 1:i + 1] = ["", note]
+                break
+    p.write_text("\n".join(lines), encoding="utf-8")
+
+
 def run_live():
     cfg = load_config()
     today = date.today().isoformat()
@@ -485,7 +507,8 @@ def run_live():
     prev_label = _read_provenance()
     prev_path = ROOT / prev_label
     if prev_path.is_file() and prev_path.read_text(encoding="utf-8") == text:
-        print("Source file unchanged since last snapshot; nothing to do.")
+        _mark_summary_checked(today)
+        print("Source file unchanged since last snapshot; summary check date refreshed.")
         return
     snap = archive_snapshot(text, today)
     try:

@@ -1,6 +1,8 @@
-# Inventory summary — 2026-07-09
+# Inventory summary — checked 2026-11-30
 
 Source snapshot: `data/snapshots/2026-07-09.csv` · 3611 use cases
+
+Last checked 2026-11-30. The source file matched this snapshot on that date.
 
 All figures below are counts of values as published in the source file.
 
