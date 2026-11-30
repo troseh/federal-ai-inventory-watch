@@ -12,7 +12,7 @@ not use and does not anticipate using covered AI.
 This document outlines the minimum information required from agencies in their compliance
 plans, which will satisfy the requirements of Section 3(b)(ii) of the Appendix to OMB
 Memorandum M-25-21 and Section 104(c) of the AI in Government Act. Agencies will report
-compliance with the case- specific practices mandated in Section 4 of the M -25-21 Appendix
+compliance with the case-specific practices mandated in Section 4 of the M-25-21 Appendix
 separately, through the annual AI use case inventory.
 Instructions
 If an agency does use or does anticipate using covered AI:
@@ -20,7 +20,7 @@ a. The agency must finalize its compliance plan within 180 days of the issuance 
 Memorandum M-25-21, which is September 30, 2025.
 b. The compliance plan must contain, at a minimum, responses to the questions identified in
 the Appendix of this document. Agencies must also update their compliance plans within
-180 days of any update to OMB Memorandum M -25-21. OMB will revise this format as
+180 days of any update to OMB Memorandum M-25-21. OMB will revise this format as
 appropriate throughout the lifetime of this requirement.
 c. Agency compliance plans must be publicly released and should be posted at
 [agency].gov/ai.
@@ -28,7 +28,7 @@ If an agency does not use and does not anticipate using covered AI:
 a. The agency must send a signed letter from the agency Chief AI Officer (CAIO) to
 OFCIO_AI@omb.eop.gov with a written determination by September 30, 2025. The
 signed letter should describe the process by which the agency assessed that it does not use
-and does not anticipate using covered AI, 3 and also the frequency with which the agency
+and does not anticipate using covered AI,3 and also the frequency with which the agency
 will reassess its enterprise environment for active AI uses.
 b. The agency must also post a notice at [agency].gov/ai with a statement indicating no
 current or anticipated use of AI technology. Notices should be posted in HTML format.
